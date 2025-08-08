@@ -11,7 +11,6 @@ Built using **HTML, CSS, and JavaScript**, it provides a smooth, minimal chat ex
 - 📱 Mobile-friendly design
 - 🛠️ Easy to customize
 
-📸 Screenshots
 
 🔑 Setup Instructions
 
